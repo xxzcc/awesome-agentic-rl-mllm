@@ -1,0 +1,106 @@
+id,title,short_name,domain,training_paradigm,rl_algorithm,reward_type,venue,year,month,base_model,action_space,avg_horizon,open_source
+1,UI-R1: Enhancing Efficient Action Prediction of GUI Agents by Reinforcement Learning,UI-R1,gui,r1_style,GRPO,outcome,arXiv,2025,3,Qwen2-VL,discrete_coord,5-10,yes
+2,GUI-R1: A Generalist R1-Style Vision-Language Action Model for GUI Agents,GUI-R1,gui,r1_style,GRPO,outcome+format,arXiv,2025,4,Qwen2-VL,discrete_coord,5-15,yes
+3,Mobile-R1: Towards Interactive RL for VLM-Based Mobile Agent,Mobile-R1,gui,r1_style,GRPO,task_level,arXiv,2025,6,Qwen2-VL,discrete_coord,5-15,yes
+4,InfiGUI-R1: Advancing Multimodal GUI Agents from Reactive Actors to Deliberative Reasoners,InfiGUI-R1,gui,r1_style,GRPO,outcome,arXiv,2025,4,Qwen2-VL,discrete_coord,5-20,yes
+5,WebAgent-R1: Training Web Agents via End-to-End Multi-Turn RL,WebAgent-R1,gui,r1_style+multi_turn,GRPO,outcome,EMNLP 2025,2025,5,Qwen2-VL,discrete_coord,5-30,yes
+6,DigiRL: Training In-The-Wild Device-Control Agents with Autonomous RL,DigiRL,gui,online,PPO_variant,outcome,NeurIPS 2024,2024,6,LLaVA,discrete_coord,5-20,yes
+7,ComputerRL: Scaling End-to-End Online RL for Computer Use Agents,ComputerRL,gui,online,GRPO,outcome,arXiv,2025,8,Qwen2-VL,discrete_coord,5-20,yes
+8,MobileRL: Online Agentic RL for Mobile GUI Agents,MobileRL,gui,online,online_RL,outcome,arXiv,2025,9,Qwen2-VL,discrete_coord,5-15,yes
+9,UI-TARS-2: Advancing GUI Agent with Multi-Turn RL,UI-TARS-2,gui,online+multi_turn,multi_turn_RL,outcome,arXiv,2025,9,proprietary,discrete_coord,5-30,no
+10,AgentCPM-GUI: Building Mobile-Use Agents with Reinforcement Fine-Tuning,AgentCPM-GUI,gui,online,RL_finetuning,outcome,EMNLP 2025,2025,6,CPM,discrete_coord,5-15,yes
+11,Agentic Reinforced Policy Optimization,ARPO,gui,multi_turn,GRPO_variant,step_level,ICLR 2026,2025,7,Qwen2-VL,discrete_coord,5-20,yes
+12,SE-GUI: Enhancing Visual Grounding via Self-Evolutionary RL,SE-GUI,gui,multi_turn,self_evo_RL,outcome+efficiency,NeurIPS 2025,2025,5,Qwen2-VL,discrete_coord,5-15,yes
+13,OS-Themis: A Scalable Critic Framework for Generalist GUI Rewards,OS-Themis,gui,reward_model,N/A,learned_critic,arXiv,2026,3,Qwen2-VL,N/A,N/A,yes
+14,GUI-Shift: Enhancing VLM-Based GUI Agents through Self-Supervised RL,GUI-SHIFT,gui,r1_style,self_supervised_RL,self_supervised,ICLR 2026,2025,5,Qwen2-VL,discrete_coord,5-15,yes
+15,Orcust: Stepwise-Feedback RL for GUI Agent,Orcust,gui,multi_turn,stepwise_RL,stepwise,arXiv,2025,9,Qwen2-VL,discrete_coord,5-20,yes
+16,UI-S1: Advancing GUI Automation via Semi-Online RL,UI-S1,gui,online,semi_online_RL,outcome,arXiv,2025,9,Qwen2-VL,discrete_coord,5-15,yes
+17,GUI Exploration Lab: Enhancing Screen Navigation via Multi-Turn RL,GUI-ExplLab,gui,multi_turn,exploration_RL,outcome,NeurIPS 2025,2025,12,Qwen2-VL,discrete_coord,5-20,yes
+18,AgentTrek: Agent Trajectory Synthesis via Guiding Replay,AgentTrek,gui,data,N/A,N/A,ICLR 2025,2024,12,N/A,N/A,N/A,yes
+19,UI-AGILE: Advancing GUI Agents with Effective RL and Precise Grounding,UI-AGILE,gui,r1_style+online,GRPO,outcome,arXiv,2025,7,Qwen2-VL,discrete_coord,5-15,yes
+20,Grounded RL for Visual Reasoning,GroundedRL,gui,r1_style,RL,visual_grounding,NeurIPS 2025,2025,5,Qwen2-VL,discrete_coord,3-10,yes
+21,Q-Transformer: Scalable Offline RL via Autoregressive Q-Functions,Q-Transformer,embodied,offline,conservative_Q,sparse+dense,CoRL 2023,2023,9,RT-2,continuous_7d,10-50,yes
+22,ReinboT: Amplifying Robot Visual-Language Manipulation with RL,ReinboT,embodied,offline,reward_weighted,offline,ICML 2025,2025,5,custom_VLA,continuous_7d,10-50,yes
+23,GigaBrain-0.5M*: A VLA from World Model-Based RL,GigaBrain,embodied,offline+world_model,world_model_RL,learned,arXiv,2026,2,custom_VLA,continuous_7d,10-100,yes
+24,NORA-1.5: VLA Trained Using World Model and Action-Based Preference Rewards,NORA-1.5,embodied,offline,DPO,preference,arXiv,2025,11,custom_VLA,continuous_7d,10-50,yes
+25,Improving VLA with Online RL,VLA-RL,embodied,online,PPO,sparse,ICRA 2025,2025,1,OpenVLA,continuous_7d,10-50,yes
+26,SimpleVLA-RL: Scaling VLA Training via RL,SimpleVLA-RL,embodied,online,GRPO,sparse,ICLR 2026,2025,9,Qwen2-VL,continuous_7d,10-50,yes
+27,Interactive Post-Training for VLA Models,RIPT-VLA,embodied,online,RL+imagination,dense,arXiv,2025,5,custom_VLA,continuous_7d,10-100,yes
+28,GRAPE: Generalizing Robot Policy via Preference Alignment,GRAPE,embodied,online,preference_RL,preference,arXiv,2024,11,custom_VLA,continuous_7d,10-50,yes
+29,ERA: Transforming VLMs into Embodied Agents,ERA,embodied,online,two_stage_RL,dense,NeurIPS 2025,2025,10,InternVL,continuous_7d,10-100,yes
+30,DeepThinkVLA: Enhancing Reasoning of VLA Models,DeepThinkVLA,embodied,online,RL+thinking,dense,arXiv,2025,11,custom_VLA,continuous_7d,10-50,yes
+31,ThinkAct: VLA Reasoning via Reinforced Visual Latent Planning,ThinkAct,embodied,online,RL+planning,dense,NeurIPS 2025,2025,7,custom_VLA,continuous_7d,10-100,yes
+32,RLinf-VLA: Unified Framework for RL of VLA Models,RLinf-VLA,embodied,online,PPO+GRPO,dense,arXiv,2025,10,multiple,continuous_7d,10-50,yes
+33,ConRFT: Reinforced Fine-tuning via Consistency Policy,ConRFT,embodied,hybrid,consistency_RL,sparse,RSS 2025,2025,2,custom_VLA,continuous_7d,10-50,yes
+34,Beyond Human Demonstrations: Diffusion-Based RL for VLA,DiffusionRL-VLA,embodied,hybrid,PPO+diffusion,dense,arXiv,2025,9,pi0,continuous_7d,10-50,no
+35,SRPO: Self-Referential Policy Optimization for VLA,SRPO,embodied,hybrid,self_referential,sparse,arXiv,2025,11,custom_VLA,continuous_7d,10-50,yes
+36,GR-RL: Going Dexterous and Precise for Long-Horizon Manipulation,GR-RL,embodied,hybrid,PPO,dense,arXiv,2025,12,custom_VLA,continuous_7d,50-200,no
+37,VLA-Reasoner: Empowering VLA with Reasoning via Online MCTS,VLA-Reasoner,embodied,test_time,MCTS,N/A,ICRA 2026,2025,9,custom_VLA,continuous_7d,10-50,yes
+38,Improving Pre-Trained VLA Policies with Model-Based Search,VLAPS,embodied,test_time,model_based_search,N/A,arXiv,2025,8,custom_VLA,continuous_7d,10-50,yes
+39,On-the-Fly VLA Adaptation via Test-Time RL,TT-VLA,embodied,test_time,online_adaptation,sparse,arXiv,2026,1,custom_VLA,continuous_7d,10-50,yes
+40,Hume: Introducing System-2 Thinking in VLA,Hume,embodied,test_time,system2_search,N/A,arXiv,2025,5,custom_VLA,continuous_7d,10-50,yes
+41,ToolRL: Reward is All Tool Learning Needs,ToolRL,tool_use,online,GRPO,outcome,arXiv,2025,4,Qwen2.5,structured_api,3-15,yes
+42,Search-R1: Training LLMs to Reason and Leverage Search Engines with RL,Search-R1,tool_use,r1_style,GRPO,outcome,arXiv,2025,3,Qwen2.5,structured_api,3-10,yes
+43,MLLM-Tool: A Multimodal LLM For Tool Agent Learning,MLLM-Tool,tool_use,online,RL,outcome,WACV 2025,2024,1,LLaVA,structured_api,3-10,yes
+44,Tina: Tiny Reasoning Models via LoRA,Tina,tool_use,online,GRPO+LoRA,outcome,arXiv,2025,4,Qwen2.5,structured_api,3-10,yes
+45,Vision-R1: Incentivizing Reasoning in MLLMs,Vision-R1,reasoning,r1_style,GRPO,rule_verification,ICLR 2026,2025,3,Qwen2-VL,text,1,yes
+46,MM-Eureka: Multimodal Reasoning with Rule-Based RL,MM-Eureka,reasoning,r1_style,GRPO,rule_verification,arXiv,2025,3,Qwen2-VL,text,1,yes
+47,R1-Onevision: Advancing Generalized Multimodal Reasoning,R1-Onevision,reasoning,r1_style,GRPO,rule_verification,ICCV 2025,2025,3,InternVL,text,1,yes
+48,LLaVA-CoT: Let VLMs Reason Step-by-Step,LLaVA-CoT,reasoning,sft+cot,N/A,N/A,arXiv,2024,11,LLaVA,text,1,yes
+49,Virgo: Reproducing o1-like MLLM,Virgo,reasoning,sft+cot,N/A,N/A,arXiv,2025,1,Qwen2-VL,text,1,yes
+50,AtomThink: Multimodal Slow Thinking with Atomic Step Reasoning,AtomThink,reasoning,r1_style,GRPO,rule_verification,TPAMI 2026,2024,11,InternVL,text,1,yes
+51,OThink-MR1: Stimulating Multimodal Reasoning via Dynamic RL,OThink-MR1,reasoning,r1_style,GRPO_variant,rule_verification,arXiv,2025,3,Qwen2-VL,text,1,yes
+52,Metis-RISE: RL Incentivizes and SFT Enhances,Metis-RISE,reasoning,hybrid_rl_sft,GRPO,rule_verification,arXiv,2025,6,Qwen2-VL,text,1,no
+53,Skywork R1V2: Multimodal Hybrid RL for Reasoning,Skywork-R1V2,reasoning,r1_style,hybrid_RL,rule_verification,arXiv,2025,4,Skywork,text,1,no
+54,VisualPRM: Effective Process Reward Model for Multimodal Reasoning,VisualPRM,reward_model,prm,N/A,process,arXiv,2025,3,InternVL,N/A,N/A,yes
+55,VL-PRM: Training VL Process Reward Models,VL-PRM,reward_model,prm,N/A,process,arXiv,2025,9,Qwen2-VL,N/A,N/A,yes
+56,VLRMBench: Benchmark for VL Reward Models,VLRMBench,reward_model,benchmark,N/A,N/A,ICCV 2025,2025,3,N/A,N/A,N/A,yes
+57,ViLBench: Suite for VL Process Reward Modeling,ViLBench,reward_model,benchmark,N/A,N/A,EMNLP 2025,2025,3,N/A,N/A,N/A,yes
+58,MPBench: Multimodal Reasoning Benchmark for Process Errors,MPBench,reward_model,benchmark,N/A,N/A,ACL Findings 2025,2025,3,N/A,N/A,N/A,yes
+59,Agent-RewardBench: Unified Benchmark for Agent Reward Models,Agent-RewardBench,reward_model,benchmark,N/A,N/A,ACL 2025,2025,6,N/A,N/A,N/A,yes
+60,Don't Lose Sight: Visually-Grounded Credit Assignment,VICRA,credit_assignment,credit_assignment,N/A,visual_grounding,OpenReview,2025,10,Qwen2-VL,N/A,N/A,no
+61,PGPO: Perception-Grounded Policy Optimization,PGPO,credit_assignment,credit_assignment,PGPO,token_level,arXiv,2026,4,Qwen2-VL,N/A,N/A,yes
+62,ICA: Information-Aware Credit Assignment,ICA,credit_assignment,credit_assignment,ICA,token_level,arXiv,2026,2,Qwen2-VL,N/A,N/A,yes
+63,Agentic Reward Modeling: Integrating Human Preferences with Verifiable Correctness,AgenticRM,reward_model,reward_model,N/A,learned,ACL 2025,2025,2,GPT-4,N/A,N/A,yes
+64,Visual Agentic Reinforcement Fine-Tuning,Visual-ARFT,gui+tool_use,online,GRPO,outcome,arXiv,2025,5,Qwen2-VL,discrete+code,5-20,yes
+65,SenseNova-MARS: Empowering Multimodal Agentic Reasoning and Search via RL,SenseNova-MARS,tool_use,online,BN-GSPO,outcome+process,arXiv,2025,12,SenseNova,structured_api+visual,3-15,no
+66,AgentRL: Scaling Agentic RL with Multi-Turn Multi-Task Framework,AgentRL-THUDM,gui+tool_use,online,GRPO_variant,outcome,arXiv,2025,10,GLM-4,mixed,5-30,yes
+67,VLM Q-Learning: Aligning VLMs for Interactive Decision-Making,VLM-QLearning,gui,offline+online,Q-learning,dense,ICLR 2025,2025,5,Qwen2-VL,discrete_coord,5-20,yes
+68,ReLook: Vision-Grounded RL with Multimodal LLM Critic for Agentic Web Coding,ReLook,gui,online,RL+critic,learned_critic,arXiv,2025,10,Qwen2-VL,code,5-15,no
+69,MedSAM-Agent: Multi-Turn Agentic RL for Medical Image Segmentation,MedSAM-Agent,tool_use,multi_turn,multi_turn_RL,process,arXiv,2026,2,SAM+LLM,structured_api,3-10,yes
+70,Syn-GRPO: Self-Evolving Data Synthesis for MLLM Perception Reasoning,Syn-GRPO,reasoning,r1_style,GRPO,rule_verification+diversity,arXiv,2025,11,Qwen2-VL,text,1,yes
+71,BaseReward: A Strong Baseline for Multimodal Reward Model,BaseReward,reward_model,reward_model,N/A,learned,arXiv,2025,9,InternVL,N/A,N/A,yes
+72,EVA: Efficient RL for End-to-End Video Agent,EVA,tool_use,online,KTO+GRPO,outcome,arXiv,2026,3,Qwen2-VL,structured_api,3-10,yes
+73,Advancing Multimodal Reasoning via RL with Cold Start,RL-ColdStart,reasoning,hybrid_rl_sft,GRPO,rule_verification,arXiv,2025,5,Qwen2-VL,text,1,yes
+74,Demystifying RL in Agentic Reasoning,Demystify-AgentRL,tool_use,online,GRPO,outcome,arXiv,2025,10,Qwen2.5,structured_api,3-15,yes
+75,Reasoning and Tool-Use Compete in Agentic RL: DART,DART,tool_use,online,GRPO+LoRA,outcome,arXiv,2026,2,Qwen2.5,structured_api,3-10,yes
+76,MARFT: Multi-Agent Reinforcement Fine-Tuning,MARFT,multi_agent,online,Flex-POMDP,outcome,arXiv,2025,4,LLaMA,structured_api,5-20,yes
+77,MARSRL: Advancing Multi-Agent Reasoning via RL with Pipeline Parallelism,MARSRL,multi_agent,online,pipeline_RL,outcome,arXiv,2025,11,Qwen2.5,structured_api,5-20,no
+78,UI-Voyager: A Self-Evolving GUI Agent Learning via Failed Experience,UI-Voyager,gui,online,self-evo_RL,outcome,arXiv,2026,3,Qwen2-VL-7B,discrete_coord,5-20,yes
+79,EvoCUA: Evolving Computer Use Agents via Scalable Synthetic Experience,EvoCUA,gui,online,PPO+evolution,outcome,arXiv,2026,1,Qwen2-VL-7B,discrete_coord,5-20,yes
+80,Youtu-Agent: Scaling Agent Productivity with Hybrid Policy Optimization,Youtu-Agent,gui,online,hybrid_PO,outcome,arXiv,2026,1,Qwen2-VL-7B,discrete_coord,5-20,yes
+81,Step-GUI Technical Report,Step-GUI,gui,online,multi-turn_RL,outcome,arXiv,2025,12,custom,discrete_coord,5-20,yes
+82,ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data,ScaleCUA,gui,online,GRPO,outcome,arXiv,2025,9,Qwen2-VL-7B,discrete_coord,5-15,yes
+83,MolmoWeb: Open Visual Web Agent and Open Data for the Open Web,MolmoWeb,gui,online,GRPO,outcome,arXiv,2026,4,Molmo,discrete_coord,5-30,yes
+84,VLA-RFT: VLA Reinforcement Fine-tuning with Verified Rewards in World Simulators,VLA-RFT,embodied,online,GRPO,outcome+dense,arXiv,2025,10,custom_VLA,continuous_7d,10-50,yes
+85,VLA-Adapter: Effective Paradigm for Tiny-Scale VLA Model,VLA-Adapter,embodied,online,adapter_RL,sparse,arXiv,2025,9,Qwen2-VL-2B,continuous_7d,10-50,yes
+86,pi-RL: Online RL Fine-tuning for Flow-based Vision-Language-Action Models,pi-RL,embodied,online,PPO,dense,arXiv,2025,11,custom_VLA,continuous_7d,10-100,no
+87,PhyCritic: Multimodal Critic Models for Physical AI,PhyCritic,reward_model,reward_model,critic_model,learned,arXiv,2026,2,InternVL,continuous_7d,N/A,yes
+88,VerlTool: Towards Holistic Agentic RL with Tool Use,VerlTool,tool_use,online,GRPO,outcome,arXiv,2025,9,Qwen2.5,structured_api,3-15,yes
+89,Act Wisely: Cultivating Meta-Cognitive Tool Use in Agentic Multimodal Models,ActWisely,tool_use,online,meta-cognitive_RL,outcome,arXiv,2026,4,Qwen2-VL-7B,structured_api,3-10,no
+90,ARM-Thinker: Reinforcing Multimodal Generative Reward Models with Agentic Tool Use,ARM-Thinker,reward_model,online,GRPO,learned,arXiv,2025,12,InternVL,structured_api,N/A,yes
+91,CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery,CORAL,multi_agent,online,evolution_RL,outcome,arXiv,2026,4,Qwen2.5,structured_api,10-50,no
+92,NitroGen: An Open Foundation Model for Generalist Gaming Agents,NitroGen,gaming,online,PPO,dense+game_score,arXiv,2026,1,custom,discrete,100-1000,yes
+93,Game-TARS: Pretrained Foundation Models for Scalable Generalist Multimodal Game Agents,Game-TARS,gaming,online,multi-task_RL,dense+game_score,arXiv,2025,10,custom,discrete,100-1000,yes
+94,RAGEN-2: Reasoning Collapse in Agentic RL,RAGEN-2,reasoning,online,GRPO,outcome,arXiv,2026,4,Qwen2.5,text,3-15,yes
+95,Agentic-MME: What Agentic Capability Really Brings to Multimodal Intelligence,Agentic-MME,benchmark,N/A,N/A,N/A,arXiv,2026,4,N/A,N/A,N/A,yes
+96,AgentGym-RL: Training LLM Agents via Multi-Turn RL,AgentGym-RL,reasoning,online,GRPO+PPO,outcome,arXiv,2025,9,Qwen2.5,structured_api,5-20,yes
+97,OpenClaw-RL: Train Any Agent Simply by Talking,OpenClaw-RL,reasoning,online,NL-guided_RL,outcome,arXiv,2026,3,custom,structured_api,5-20,yes
+98,MetaClaw: Agent That Meta-Learns and Evolves in the Wild,MetaClaw,reasoning,online,meta-learning_RL,outcome,arXiv,2026,3,custom,structured_api,5-20,yes
+99,OmniGAIA: Towards Native Omni-Modal AI Agents,OmniGAIA,reasoning,online,omni-modal_RL,outcome,arXiv,2026,2,custom,structured_api,5-20,no
+100,Youtu-LLM: Unlocking Native Agentic Potential for Lightweight LLMs,Youtu-LLM,gui,online,GRPO,outcome,arXiv,2026,1,Qwen2-VL-2B,discrete_coord,5-15,yes
+101,Hyperagents: Hypernetwork-Based Multi-Agent Systems,Hyperagents,multi_agent,online,hypernetwork_RL,outcome,arXiv,2026,3,custom,structured_api,10-50,no
+102,Soft Adaptive Policy Optimization,SAPO,reasoning,online,SAPO,outcome,arXiv,2025,11,Qwen2.5,text,N/A,yes
+103,From Reasoning to Agentic: Credit Assignment in RL for LLMs,CA-Survey,credit_assignment,N/A,N/A,N/A,arXiv,2026,4,N/A,N/A,N/A,yes
+104,MM-BrowseComp: Comprehensive Benchmark for Multimodal Browsing Agents,MM-BrowseComp,benchmark,N/A,N/A,N/A,arXiv,2025,8,N/A,N/A,N/A,yes
+105,MTU-Bench: Multi-granularity Tool-Use Benchmark for LLMs,MTU-Bench,benchmark,N/A,N/A,N/A,ICLR,2024,10,N/A,structured_api,N/A,yes
